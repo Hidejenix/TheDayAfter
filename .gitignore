@@ -1,0 +1,26 @@
+# chaves e certificados gerados localmente (make_local_ca.py) - NAO publicar
+servicos/tls/*.key
+servicos/tls/*.pem
+servicos/tls/capturas/
+# dados do emulador do Firestore (personagens, saves)
+servicos/firestore_emu/emu_data*/
+servicos/firestore_emu/*.log
+# configuracao da VPS (IP publico) gerada pelo linux/subir_tudo.sh
+linux/vps.conf
+# logs
+*.log
+logs/
+__pycache__/
+*linux/
+# configuracao local do painel (IP da VM, caminho da chave)
+painel/config.json
+# IP do servidor e SteamId local do cliente (nao publicar)
+cliente/host.txt
+cliente/steamid.txt
+cliente_para_enviar.zip
+# launcher: versoes geradas para publicar, configuracao e versao locais
+dist/
+launcher/config.json
+launcher/versao.txt
+launcher/__pycache__/
+launcher/launcher.log*
